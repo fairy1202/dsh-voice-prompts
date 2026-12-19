@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Voice prompts",
+    "description": "Two short local voice alerts only; does not read replies, use the network, or make model calls. Says “有问题待确认” for a question card or approval, and “任务已完成” when a top-level turn ends normally."
+  }
+}

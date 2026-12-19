@@ -1,0 +1,9 @@
+- insert:
+    - id: voice-prompts
+      name: '@local/dsh-voice-prompts'
+      config:
+        pendingText: 有问题待确认
+        completeText: 任务已完成
+        notifyApprovals: true
+        voice: Tingting
+        rate: 180
