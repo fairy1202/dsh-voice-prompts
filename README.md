@@ -27,6 +27,8 @@
 
 在 DeepSeek Harness 的「插件」页面选择「添加插件」，选中本目录即可。它已经作为本地 bundle 安装在当前 profile 中。
 
+本版本要求 DeepSeek Harness `^0.4.0-alpha.1`（见 `package.json` 的 `engines.dsh`）。
+
 本插件面向 macOS：需要系统自带的 `/usr/bin/say`，以及配置中指定的声音。本机可用的默认声音是 `Tingting`（普通话音色）。如果换到没有该声音的 Mac，可以在本插件目录的 `cordis.patch.yml` 中改用已安装的其他声音，或把 `voice` 留空使用系统默认声音。可用 `say -v '?'` 查看声音列表。
 
 ## 配置

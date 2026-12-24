@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-voice-prompts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Spoken alerts for pending questions and completed tasks in DeepSeek Harness.",
   "type": "module",
@@ -17,7 +17,7 @@
     "README.md"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.4.0-alpha.1"
   },
   "dsh": {
     "bundle": {
